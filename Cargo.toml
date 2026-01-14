@@ -1,0 +1,10 @@
+[package]
+name = "m1to_checker"
+version = "0.1.0"
+edition = "2024"
+authors = ["Venilson Neves <venilsoncosta21@gmail.com>"]
+description = "Uma biblioteca para validar quem é o maior goleiro da história."
+license = "MIT"
+repository = "https://github.com/venilsoncosta/m1to_checker"
+
+[dependencies]
